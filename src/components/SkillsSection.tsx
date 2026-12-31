@@ -6,7 +6,7 @@ export function SkillsSection() {
   return (
     <section
       id="skills"
-      className="relative py-20 sm:py-28 border-t border-white/[0.06]"
+      className="relative py-14 sm:py-28 border-t border-white/[0.06]"
     >
       <div
         aria-hidden="true"

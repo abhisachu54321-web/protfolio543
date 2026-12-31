@@ -36,7 +36,7 @@ export function Hero({
       id="home"
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="relative min-h-0 sm:min-h-[min(100svh,760px)] md:min-h-[min(100svh,900px)] flex items-center pt-[118px] pb-16 sm:pt-28 sm:pb-16 md:pt-32 md:pb-20 overflow-x-clip overflow-y-hidden"
+      className="relative min-h-0 sm:min-h-[min(100svh,760px)] md:min-h-[min(100svh,900px)] flex items-center pt-[94px] pb-12 sm:pt-28 sm:pb-16 md:pt-32 md:pb-20 overflow-x-clip overflow-y-hidden"
     >
       {/* Subtle architectural grid overlay */}
       <div
@@ -49,32 +49,32 @@ export function Hero({
       />
 
       <div className="relative z-10 mx-auto w-full max-w-[1200px] px-4 min-[360px]:px-5 sm:px-6 md:px-8 lg:px-10">
-        <div className="grid grid-cols-1 sm:grid-cols-12 items-center gap-10 sm:gap-6 md:gap-8 lg:gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-12 items-center gap-7 sm:gap-6 md:gap-8 lg:gap-10">
           {/* Left typography column (first & left-aligned on mobile like reference, left on desktop) */}
           <div className="sm:col-span-7 md:col-span-6 flex flex-col items-start text-left">
-            <p className="text-[13px] font-medium text-[#BFA0F2] tracking-[0.2em] mb-4">
+            <p className="text-[12px] sm:text-[13px] font-medium text-[#BFA0F2] tracking-[0.2em] mb-2.5 sm:mb-4">
               {PORTFOLIO_PROFILE.greeting}
             </p>
 
-            <h1 className="font-[family-name:var(--font-display)] text-[clamp(2.5rem,12.8vw,3.35rem)] sm:text-[clamp(2.45rem,5.4vw,3.8rem)] md:text-[clamp(2.7rem,5.2vw,4.9rem)] lg:text-[clamp(2.85rem,6.2vw,4.9rem)] font-semibold leading-[1.04] sm:leading-[1.02] tracking-[-0.03em] sm:tracking-[-0.032em] text-white [text-wrap:balance]">
+            <h1 className="font-[family-name:var(--font-display)] text-[clamp(2.1rem,9.2vw,2.75rem)] sm:text-[clamp(2.45rem,5.4vw,3.8rem)] md:text-[clamp(2.7rem,5.2vw,4.9rem)] lg:text-[clamp(2.85rem,6.2vw,4.9rem)] font-semibold leading-[1.04] sm:leading-[1.02] tracking-[-0.03em] sm:tracking-[-0.032em] text-white [text-wrap:balance]">
               {PORTFOLIO_PROFILE.name}
             </h1>
 
-            <p className="mt-4 text-[clamp(0.95rem,4.45vw,1.16rem)] sm:text-[17px] md:text-[18.5px] font-medium text-[#E8E8F0] tracking-[-0.01em] whitespace-nowrap min-[360px]:whitespace-normal [text-wrap:balance]">
+            <p className="mt-2.5 sm:mt-4 text-[15px] min-[390px]:text-[16px] sm:text-[17px] md:text-[18.5px] font-medium text-[#E8E8F0] tracking-[-0.01em] whitespace-nowrap min-[360px]:whitespace-normal [text-wrap:balance]">
               {PORTFOLIO_PROFILE.subtitle}
             </p>
 
-            <p className="mt-5 max-w-[33ch] sm:max-w-[44ch] lg:max-w-[46ch] text-[16px] sm:text-[15px] md:text-[16px] leading-[1.68] text-[#A6A6B6] [text-wrap:pretty]">
+            <p className="mt-3.5 sm:mt-5 max-w-[33ch] sm:max-w-[44ch] lg:max-w-[46ch] text-[14.5px] sm:text-[15px] md:text-[16px] leading-[1.6] sm:leading-[1.68] text-[#A6A6B6] [text-wrap:pretty]">
               {PORTFOLIO_PROFILE.heroDescription}
             </p>
 
             {/* Two primary CTA buttons — stacked left-aligned on mobile like reference, inline on larger screens */}
-            <div className="mt-9 sm:mt-8 md:mt-9 flex flex-col items-start sm:flex-row sm:flex-wrap sm:items-center gap-3.5 sm:gap-3 md:gap-4 w-full sm:w-auto">
+            <div className="mt-6 sm:mt-8 md:mt-9 flex flex-col items-start sm:flex-row sm:flex-wrap sm:items-center gap-2.5 sm:gap-3 md:gap-4 w-full sm:w-auto">
               <MagneticWrap>
                 <button
                   type="button"
                   onClick={onExploreWork}
-                  className="inline-flex items-center justify-center gap-2 h-[52px] sm:h-12 px-7 sm:px-6 rounded-full text-[15.5px] sm:text-[14.5px] font-medium text-white btn-violet whitespace-nowrap shrink-0 cursor-pointer"
+                  className="inline-flex items-center justify-center gap-2 h-[46px] sm:h-12 px-6 rounded-full text-[14.5px] font-medium text-white btn-violet whitespace-nowrap shrink-0 cursor-pointer"
                 >
                   <span>Explore My Work</span>
                   <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -84,7 +84,7 @@ export function Hero({
               <button
                 type="button"
                 onClick={onConnect}
-                className="inline-flex items-center justify-center gap-2 h-[52px] sm:h-12 px-7 sm:px-6 rounded-full text-[15.5px] sm:text-[14.5px] font-medium text-[#EFEFF5] glass-button whitespace-nowrap shrink-0 cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 h-[46px] sm:h-12 px-6 rounded-full text-[14.5px] font-medium text-[#EFEFF5] glass-button whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <span>Let’s Connect</span>
                 <ArrowUpRight className="w-4 h-4 text-[#C49CFF]" aria-hidden="true" />
@@ -92,7 +92,7 @@ export function Hero({
             </div>
 
             {/* Social links — left-aligned below divider */}
-            <div className="mt-10 pt-6 sm:mt-8 sm:pt-5 md:mt-10 md:pt-6 border-t border-white/[0.08] w-full max-w-[460px] flex flex-wrap items-center justify-start gap-x-5 min-[390px]:gap-x-6 gap-y-1.5 sm:gap-y-2">
+            <div className="mt-6 pt-4 sm:mt-8 sm:pt-5 md:mt-10 md:pt-6 border-t border-white/[0.08] w-full max-w-[460px] flex flex-wrap items-center justify-start gap-x-5 min-[390px]:gap-x-6 gap-y-1.5 sm:gap-y-2">
               {PORTFOLIO_PROFILE.socials.map((social) => (
                 <a
                   key={social.id}
@@ -118,7 +118,7 @@ export function Hero({
                 transform: `translate3d(${parallax.x}px, ${parallax.y}px, 0)`,
                 transition: 'transform 280ms cubic-bezier(0.16, 1, 0.3, 1)',
               }}
-              className="relative w-full max-w-[272px] min-[360px]:max-w-[300px] min-[390px]:max-w-[320px] min-[430px]:max-w-[340px] sm:max-w-[260px] md:max-w-[340px] lg:max-w-[400px]"
+              className="relative w-full max-w-[232px] min-[360px]:max-w-[248px] min-[390px]:max-w-[264px] min-[430px]:max-w-[280px] sm:max-w-[260px] md:max-w-[340px] lg:max-w-[400px]"
             >
               {/* Restrained atmospheric halo behind glass vessel */}
               <div

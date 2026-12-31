@@ -8,7 +8,7 @@ export function AboutSection() {
   return (
     <section
       id="about"
-      className="relative py-20 sm:py-28 border-t border-white/[0.06]"
+      className="relative py-14 sm:py-28 border-t border-white/[0.06]"
     >
       <div className="mx-auto w-full max-w-[1200px] px-5 sm:px-8 lg:px-10">
         {/* Asymmetrical three-column narrative intro */}
