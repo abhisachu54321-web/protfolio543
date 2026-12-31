@@ -48,30 +48,25 @@ export default function App() {
     [projects, selectedProjectId],
   );
 
-  // Track active section while scrolling for navbar highlight
+  // Track the section nearest the top of the viewport for a reliable navbar highlight.
   useEffect(() => {
-    const sections = MOBILE_NAV_ITEMS.map((item) => document.getElementById(item.id)).filter(
-      (el): el is HTMLElement => Boolean(el),
-    );
-    if (sections.length === 0) return;
+    const updateActiveSection = () => {
+      const scrollPosition = window.scrollY + 112;
+      let current: NavSectionId = 'home';
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible[0]?.target.id) {
-          setActiveSection(visible[0].target.id as NavSectionId);
+      for (const item of MOBILE_NAV_ITEMS) {
+        const section = document.getElementById(item.id);
+        if (section && section.offsetTop <= scrollPosition) {
+          current = item.id;
         }
-      },
-      {
-        rootMargin: '-28% 0px -48% 0px',
-        threshold: [0.15, 0.35, 0.6],
-      },
-    );
+      }
 
-    sections.forEach((sec) => observer.observe(sec));
-    return () => observer.disconnect();
+      setActiveSection((previous) => (previous === current ? previous : current));
+    };
+
+    window.addEventListener('scroll', updateActiveSection, { passive: true });
+    updateActiveSection();
+    return () => window.removeEventListener('scroll', updateActiveSection);
   }, []);
 
   const scrollToSection = useCallback((id: NavSectionId) => {
@@ -82,7 +77,9 @@ export default function App() {
     }
     const target = document.getElementById(id);
     if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const navbarOffset = 96;
+      const targetTop = Math.max(0, target.getBoundingClientRect().top + window.scrollY - navbarOffset);
+      window.scrollTo({ top: targetTop, behavior: 'smooth' });
     }
   }, []);
 
