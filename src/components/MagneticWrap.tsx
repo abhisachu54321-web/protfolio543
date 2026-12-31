@@ -11,6 +11,7 @@ export function MagneticWrap({ children, strength = 0.22, className = '' }: Magn
   const [offset, setOffset] = useState({ x: 0, y: 0 });
 
   const handleMove = (event: MouseEvent<HTMLDivElement>) => {
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     const el = ref.current;
     if (!el) return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;

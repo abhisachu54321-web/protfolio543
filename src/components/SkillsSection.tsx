@@ -6,11 +6,11 @@ export function SkillsSection() {
   return (
     <section
       id="skills"
-      className="relative py-14 sm:py-28 border-t border-white/[0.06]"
+      className="relative py-14 sm:py-28 border-t border-white/[0.06] overflow-x-clip"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[560px] h-[300px] rounded-full bg-white/[0.018] blur-[120px]"
+        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[min(560px,100vw)] h-[300px] rounded-full bg-white/[0.018] blur-[120px]"
       />
 
       <div className="relative z-10 mx-auto w-full max-w-[1200px] px-5 sm:px-8 lg:px-10">

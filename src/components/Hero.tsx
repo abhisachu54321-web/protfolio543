@@ -22,6 +22,7 @@ export function Hero({
   const hasCustomPhoto = Boolean(profilePhoto) && !photoFailed;
 
   const handleMouseMove = (event: MouseEvent<HTMLElement>) => {
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const rect = event.currentTarget.getBoundingClientRect();
     const nx = (event.clientX - rect.left) / rect.width - 0.5;
@@ -49,9 +50,9 @@ export function Hero({
       />
 
       <div className="relative z-10 mx-auto w-full max-w-[1200px] px-4 min-[360px]:px-5 sm:px-6 md:px-8 lg:px-10">
-        <div className="grid grid-cols-1 sm:grid-cols-12 items-center gap-7 sm:gap-6 md:gap-8 lg:gap-10">
+        <div className="grid grid-cols-[minmax(0,1fr)] sm:grid-cols-12 items-center gap-7 sm:gap-6 md:gap-8 lg:gap-10">
           {/* Left typography column (first & left-aligned on mobile like reference, left on desktop) */}
-          <div className="sm:col-span-7 md:col-span-6 flex flex-col items-start text-left">
+          <div className="min-w-0 sm:col-span-7 md:col-span-6 flex flex-col items-start text-left">
             <p className="text-[12px] sm:text-[13px] font-medium text-[#BFA0F2] tracking-[0.2em] mb-2.5 sm:mb-4">
               {PORTFOLIO_PROFILE.greeting}
             </p>
@@ -60,7 +61,7 @@ export function Hero({
               {PORTFOLIO_PROFILE.name}
             </h1>
 
-            <p className="mt-2.5 sm:mt-4 text-[15px] min-[390px]:text-[16px] sm:text-[17px] md:text-[18.5px] font-medium text-[#E8E8F0] tracking-[-0.01em] whitespace-nowrap min-[360px]:whitespace-normal [text-wrap:balance]">
+            <p className="mt-2.5 sm:mt-4 text-[15px] min-[390px]:text-[16px] sm:text-[17px] md:text-[18.5px] font-medium text-[#E8E8F0] tracking-[-0.01em] whitespace-normal [text-wrap:balance]">
               {PORTFOLIO_PROFILE.subtitle}
             </p>
 

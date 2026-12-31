@@ -1,3 +1,12 @@
+import portraitImage from '../assets/images/abhishek_portrait.webp';
+import sculptureImage from '../assets/images/hero_glass_sculpture_1798641992458.jpg';
+import auraflowImage from '../assets/images/project_auraflow_1798641994073.jpg';
+import lazyBeeImage from '../assets/images/project_lazy_hazy_bee_1798643610206.jpg';
+import timetableImage from '../assets/images/project_timetable_generator_1798643610468.jpg';
+import auraAiImage from '../assets/images/project_aura_ai_1798643611814.jpg';
+import kallanumImage from '../assets/images/project_kallanum_policum_1798643611834.jpg';
+import customProjectImage from '../assets/images/project_custom_slot_1798641997832.jpg';
+
 export interface SocialLink {
   id: 'github' | 'linkedin' | 'instagram';
   label: string;
@@ -84,8 +93,8 @@ export const PORTFOLIO_PROFILE = {
     'I build digital products, experiment with emerging technology, and turn practical ideas into clean, working applications.',
   // Place your real photograph inside /src/assets/images/ and set its path here
   // (e.g. '/src/assets/images/abhishek_portrait.jpg'), or upload directly in the hero preview.
-  profilePhotoUrl: '/src/assets/images/abhishek_portrait.webp',
-  heroSculptureImage: '/src/assets/images/hero_glass_sculpture_1798641992458.jpg',
+  profilePhotoUrl: portraitImage,
+  heroSculptureImage: sculptureImage,
   heroFloatingLabel: 'Build · Innovate · Grow',
   email: 'as9532382@gmail.com',
   location: 'Kerala, India',
@@ -249,7 +258,7 @@ export const INITIAL_PROJECTS: ProjectItem[] = [
     status: 'Application',
     year: '2026',
     technologies: [],
-    image: '/src/assets/images/project_auraflow_1798641994073.jpg',
+    image: auraflowImage,
     imageAlt: 'AuraFlow dark minimalist glass finance preview',
     githubUrl: '',
     liveUrl: '',
@@ -269,7 +278,7 @@ export const INITIAL_PROJECTS: ProjectItem[] = [
     status: 'Website',
     year: '2026',
     technologies: [],
-    image: '/src/assets/images/project_lazy_hazy_bee_1798643610206.jpg',
+    image: lazyBeeImage,
     imageAlt: 'Lazy Hazy Bee website project preview visual',
     githubUrl: '',
     liveUrl: 'https://lazyhazybee.vercel.app/',
@@ -288,7 +297,7 @@ export const INITIAL_PROJECTS: ProjectItem[] = [
     status: 'Tool',
     year: '2026',
     technologies: [],
-    image: '/src/assets/images/project_timetable_generator_1798643610468.jpg',
+    image: timetableImage,
     imageAlt: 'Timetable Generator layered smoked glass schedule grid visual',
     githubUrl: '',
     liveUrl: '',
@@ -310,7 +319,7 @@ export const INITIAL_PROJECTS: ProjectItem[] = [
     status: 'Concept · WIP',
     year: '2026',
     technologies: [],
-    image: '/src/assets/images/project_aura_ai_1798643611814.jpg',
+    image: auraAiImage,
     imageAlt: 'Aura AI translucent crystalline sphere with violet filaments',
     githubUrl: '',
     liveUrl: 'https://abhisachu54321-web.github.io/AURA_AI/',
@@ -331,7 +340,7 @@ export const INITIAL_PROJECTS: ProjectItem[] = [
     status: 'Game',
     year: '2026',
     technologies: [],
-    image: '/src/assets/images/project_kallanum_policum_1798643611834.jpg',
+    image: kallanumImage,
     imageAlt: 'Kallanum Policum dark glass playing cards still life',
     githubUrl: '',
     liveUrl: 'https://kallanumpoliceum543.vercel.app/',
@@ -350,7 +359,7 @@ export const INITIAL_PROJECTS: ProjectItem[] = [
     status: 'Game',
     year: '2026',
     technologies: [],
-    image: '/src/assets/images/project_custom_slot_1798641997832.jpg',
+    image: customProjectImage,
     imageAlt: 'Minimal smoked glass prism representing the Flames project',
     githubUrl: '',
     liveUrl: 'https://flamesgame543.vercel.app/',

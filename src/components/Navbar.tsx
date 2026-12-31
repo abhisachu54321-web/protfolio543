@@ -47,7 +47,7 @@ export function Navbar({ activeSection, onNavigate, onOpenContact }: NavbarProps
   };
 
   return (
-    <header className="fixed top-4 inset-x-0 z-50 px-4 sm:px-6 pointer-events-none">
+    <header className="fixed inset-x-0 z-50 px-4 sm:px-6 pointer-events-none" style={{ top: 'max(1rem, env(safe-area-inset-top))' }}>
       <div className="mx-auto max-w-[1120px] pointer-events-auto">
         <div
           className={`glass-nav flex items-center justify-between gap-4 md:gap-8 h-[56px] sm:h-[60px] pl-2 pr-2 sm:pl-2 sm:pr-2.5 rounded-full transition-colors duration-200 ${
@@ -129,7 +129,7 @@ export function Navbar({ activeSection, onNavigate, onOpenContact }: NavbarProps
           <nav
             id="mobile-nav-panel"
             aria-label="Mobile navigation"
-            className="md:hidden mt-2.5 p-3 rounded-2xl glass-panel flex flex-col gap-1"
+            className="mobile-nav-panel md:hidden mt-2.5 p-3 rounded-2xl flex flex-col gap-1"
           >
             {MOBILE_NAV_ITEMS.map((item) => {
               const isActive = activeSection === item.id;
