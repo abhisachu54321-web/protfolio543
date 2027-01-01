@@ -54,6 +54,10 @@ html {
   animation: mobile-menu-zoom-in 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+.mobile-brand-label {
+  text-shadow: 0 0 14px rgba(168, 107, 255, 0.18);
+}
+
 .mobile-nav-panel::before {
   content: '';
   position: absolute;

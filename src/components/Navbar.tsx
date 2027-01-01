@@ -69,6 +69,13 @@ export function Navbar({ activeSection, onNavigate, onOpenContact }: NavbarProps
             />
           </a>
 
+          <span
+            aria-hidden="true"
+            className="mobile-brand-label md:hidden min-w-0 flex-1 px-2 text-center font-[family-name:var(--font-display)] text-[15px] font-medium italic tracking-[0.12em] text-[#F4F1FA] whitespace-nowrap"
+          >
+            Portfolio
+          </span>
+
           {/* Zone 2: Clean single-line navigation links */}
           <nav
             aria-label="Primary navigation"
